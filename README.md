@@ -2,6 +2,8 @@
 
 **FairSlice** is a web service that, from a photo of a dish (pizza, cake, paella...), tries to **identify ingredients** and calculate a **"fair" partition** for \(N\) people. It returns an image with colored areas (what each person gets) and distribution metrics.
 
+Built for the Google Tech Roulette hackathon (GDG IE University). Won **Best Presentation and Idea**. Writeup: [LinkedIn](https://www.linkedin.com/posts/pedro-jon-fuentes_we-went-to-our-first-hackathon-at-google-activity-7455206422524489728-YfDP).
+
 The repo runs as a **Streamlit app** (fast UI in pure Python).
 
 ---
