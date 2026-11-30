@@ -134,3 +134,4 @@ Notes:
 
 - In Cloud Run, make sure the runtime has permissions for Vertex AI (service account with appropriate permissions).
 - If you don't configure credentials/permissions, the vision phase will fail.
+---
